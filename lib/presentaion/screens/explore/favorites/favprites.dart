@@ -259,7 +259,7 @@ class _TravelTourCardState extends State<TravelTourCard> {
         children: [
           // Image Section - Fixed height
           SizedBox(
-            height: 148,
+            height: 168,
             child: Stack(
               children: [
                 ClipRRect(
@@ -269,7 +269,7 @@ class _TravelTourCardState extends State<TravelTourCard> {
                   ),
                   child: Image.network(
                     widget.imageUrl,
-                    height: 148,
+                    height: 168,
                     width: double.infinity,
                     fit: BoxFit.cover,
                   ),

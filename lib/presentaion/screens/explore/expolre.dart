@@ -180,31 +180,30 @@ class _ExpolreState extends State<Expolre> with SingleTickerProviderStateMixin {
                 ListView(
                   padding: EdgeInsets.zero,
                   children: [
-                    const SizedBox(height: 20),
-                    PostWidget(
-                      userName: "Abdullah Al Junaid",
-                      location: "Naples, Italy",
-                      timeAgo: "1 hr",
-                      postText:
-                          "Lost in the charm of Naples — where every street feels like a story waiting to be told.",
-                      // postImage:
-                      //     "https://upload.wikimedia.org/wikipedia/commons/e/ea/Castello_Aragonese_dell%27isola_di_Ischia.jpg",
-                      postImage: Assets.images.gardenPicture.path,
-                      likedBy: "Asif Mohammad",
-                      // actionName: "",
+                    SizedBox(
+                      height: 400, // Fixed height for each card
+                      child: TravelTourCard(
+                        title: 'Amalfi Coast Scenic Drive Day Tour',
+                        imageUrl: Assets.images.roseAndBulding.path,
+                        price: 'US \$ 64.55',
+                      ),
                     ),
-                    const SizedBox(height: 20),
-                    PostWidget(
-                      userName: "Abdullah Al Junaid",
-                      location: "Naples, Italy",
-                      timeAgo: "1 hr",
-                      postText:
-                          "Lost in the charm of Naples — where every street feels like a story waiting to be told.",
-                      // postImage:
-                      //     "https://upload.wikimedia.org/wikipedia/commons/e/ea/Castello_Aragonese_dell%27isola_di_Ischia.jpg",
-                      postImage: Assets.images.gardenPicture.path,
-                      likedBy: "Asif Mohammad",
+                    SizedBox(
+                      height: 400, // Fixed height for each card
+                      child: TravelTourCard(
+                        title: 'Rome City Highlights Guided Tour',
+                        imageUrl: Assets.images.seaRose.path,
+                        price: 'US \$ 80.00',
+                      ),
                     ),
+                    // SizedBox(
+                    //   height: 400, // Fixed height for each card
+                    //   child: TravelTourCard(
+                    //     title: 'Venice Gondola Experience',
+                    //     imageUrl: 'https://picsum.photos/800/600?3',
+                    //     price: 'US \$ 45.00',
+                    //   ),
+                    // ),
                   ],
                 ),
               ],
